@@ -1,0 +1,50 @@
+/* Adaptações posteriores para a cópia de exibição. O CSS da prova fica em style.css. */
+.retorno {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .3rem 1rem;
+  background: #fff;
+  color: #193a2b;
+  font-size: .92rem;
+  padding: .45rem 1rem;
+  margin-bottom: .75rem;
+}
+.retorno a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: bold;
+  color: #21523b;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+#nav { flex-wrap: wrap; row-gap: .8rem; }
+#nav a:focus-visible, #nav [aria-current] { text-decoration: underline; text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid #9e4210; outline-offset: 3px; }
+#nav a:focus-visible { outline-color: white; }
+.contatoIMG img { max-width: 100%; height: auto; }
+.foto { min-width: 0; }
+#main, #footer { overflow-wrap: anywhere; }
+#footer p { color: white; text-align: center; font-size: 20px; font-weight: bold; }
+#enviar:disabled { opacity: 1; cursor: not-allowed; }
+.aviso { text-align: center; margin-block: 1rem; color: #37453b; }
+@media (max-width: 1240px) {
+  body { margin: 2% auto; width: min(94%, 790px); }
+  .foto { margin: 4%; width: 42%; }
+}
+@media (max-width: 680px) {
+  .retorno { justify-content: center; padding: .4rem .5rem .8rem; font-size: .87rem; }
+  #main { padding: 1.1rem; }
+  #main h1 { font-size: 1.65rem; margin-bottom: 1rem; }
+  .conteudo p { font-size: 1rem; line-height: 1.5; margin-bottom: .9rem; }
+  #nav { padding: .5rem 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+  #nav a { display: grid; place-items: center; text-align: center; min-height: 44px; padding: .25rem; font-size: .85rem; }
+  #nav a:nth-child(even) { border: 0; }
+  .container { display: block; }
+  .foto { margin: 1rem 0 2rem; width: auto; }
+  #footer { padding: 1.2rem; }
+  #footer p { font-size: 1rem; }
+  input, textarea { font-size: 1rem; }
+}

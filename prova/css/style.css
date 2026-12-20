@@ -1,0 +1,123 @@
+/* Reset total do CSS + Adição de uma fonte personalizada + a retirada das barras inferiores dos links (a) */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* Adição de dois fundos, caso a primeira imagem quebre + espaço com margin do conteudo principal */
+body{
+    background-image: url(../images/fundo.png);
+    background-color: #97e279;
+    background-repeat: repeat;
+    margin: 2% 25%;
+}
+/* banner sempre ocupando o espaço desejado */
+.capa{
+    width: 100%;
+    height: auto;
+}
+#nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    background-color: #2e7d32;
+    padding: 15px;
+}
+#nav a {
+    padding: 0px 15px;
+    color: white;
+    /* para fazer as barras que fica entre os elementos de navegação */
+    border-right: white 2px solid;
+}
+#nav a:hover{
+    color: #2e7d32;
+    background-color: white;
+}
+#main{
+    width: 100%;
+    background-color: white;
+    padding: 2%;
+}
+/* Aqui eu utilizei o id do pertecente e para não precisar colocar classes nos h1 e etc, como está abaixo*/
+#main h1{
+   color: #2e7d32;
+   text-align: center;
+   margin-bottom: 2%;
+}
+.conteudo p{
+    font-size: large;
+    margin-bottom: 2%;
+}
+#footer {
+    padding: 30px;
+    background-color: #2e7d32;
+}
+#footer h1{
+    font-size: 20px;
+    color: white;
+    text-align: center;
+}
+/* Aqui foi utilizado o span para trechos espeçificos do código */
+span {
+    color: #2e7d32;
+    font-weight: bold; 
+    /* Utilizei o bold, para facilitar, porém no primeiro coloquei strong para demonstrar */
+}
+
+.formulario{
+    margin-bottom: 10px;
+}
+.formularioTexto{
+    margin-bottom: 5px;
+}
+/* virgula permite eu fazer a atribuição a dois elementos */
+input, textarea{
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    border: 2px solid #2e7d32;
+    padding: 10px;
+}
+
+/* utilizado para deixar as imagens + texto um do lado do outro */
+.container {
+    display: flex;
+}
+.foto {
+    width: 350px;
+    margin: 50px;
+}
+.foto p {
+    margin: 10px;
+}
+.foto img {
+    width: 100%;
+    border: 6px solid #2e7d32;
+}
+.foto h2{
+    text-align: center;
+    color: #2e7d32;
+}
+
+.contatoIMG{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 0px;
+}
+/* centralizar o botão */
+.botao {
+    margin: 20px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#enviar {
+    text-align: center;
+    margin: auto;
+    width: auto;
+    color: white;
+    background-color: #2e7d32;
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contato · Ana Silva Fotografia</title>
+    <meta name="description" content="Experimente o formulário de contato local do portfólio fictício de Ana Silva.">
+    <link rel="icon" href="assets/apertura.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/contato.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header class="shell mast">
+      <a class="brand" href="index.html"><img src="assets/apertura.svg" width="36" height="36" alt="">Ana Silva</a>
+      <nav aria-label="Principal">
+        <a href="index.html">Início</a>
+        <a href="biografia.html">Biografia</a>
+        <a href="galeria.html">Galeria</a>
+        <a href="contato.html" aria-current="page">Contato</a>
+        <a href="prova.html">Prova original</a>
+      </nav>
+    </header>
+    <main class="shell" id="conteudo">
+      <section class="contact" aria-labelledby="contato">
+        <div>
+          <p class="kicker">Contato</p>
+          <h1 id="contato">Vamos<br><em>conversar?</em></h1>
+          <p class="intro">Escreva uma pergunta sobre a série ou uma proposta de ensaio.</p>
+          <p>Use dados fictícios. O formulário apenas exibe uma prévia nesta página, sem enviar ou salvar a mensagem.</p>
+        </div>
+        <form autocomplete="off">
+          <label for="nome">Nome</label>
+          <input id="nome" required maxlength="70" pattern=".*\S.*" title="Digite um nome, sem deixar o campo em branco.">
+          <label for="email">E-mail</label>
+          <input id="email" type="email" required maxlength="120" placeholder="ana@example.org">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" rows="5" required maxlength="1000"></textarea>
+          <div class="actions">
+            <button class="cta" type="submit">Ver prévia <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+            <button class="clear" type="reset">Limpar</button>
+          </div>
+          <section class="preview" tabindex="-1" hidden aria-labelledby="resumo">
+            <h2 id="resumo">Prévia local</h2>
+            <strong></strong>
+            <p></p>
+          </section>
+        </form>
+      </section>
+    </main>
+    <footer class="shell">
+      <span>Projeto acadêmico de <strong>Gabriel Santoni Espindola</strong></span>
+      <span>Portfólio fictício · Imagens geradas por IA</span>
+    </footer>
+  </body>
+</html>

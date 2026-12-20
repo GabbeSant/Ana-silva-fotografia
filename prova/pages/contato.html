@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato · Prova original</title>
+    <meta name="description" content="Formulário demonstrativo do projeto da prova prática.">
+    <!-- link com css -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/exibicao.css">
+</head>
+<body>
+    <aside class="retorno" aria-label="Sobre a entrega">
+      <a href="../../prova.html">← Voltar à apresentação</a>
+      <strong>Prova prática · 1h30 a 2h · Sem IA</strong>
+    </aside>
+      <!-- Cabeçalho do site -->
+     <div id="header">
+        <img src="../images/capa.png" alt="Ana Silva, fotógrafa" class="capa" />
+        <div id="nav" role="navigation" aria-label="Páginas da prova">
+        <!-- elementos de navegação pelo site -->
+        <!-- todos para as páginas respectivas do site -->
+            <a href="../index.html"><strong>HOME</strong></a>
+            <a href="../pages/biografia.html"><strong>BIOGRAFIA</strong></a>
+            <a href="../pages/galeria.html"><strong>GALERIA DE FOTOS</strong></a>
+            <a href="../pages/contato.html" aria-current="page"><strong>CONTATO</strong></a>
+        </div>
+    </div>
+    <!-- Conteúdo principal do site -->
+    <main id="main">
+        <h1 class="titulo">
+          Contato
+        </h1>
+        <div class="conteudo">
+        <p>
+          <strong><span>Ficou interessado no trabalho da Ana Silva ou tem alguma dúvida, sugestão ou proposta? </span></strong>
+          Este espaço é dedicado para que você possa entrar em contato diretamente com a fotógrafa.
+          Seja para agendar uma sessão fotográfica, propor uma parceria, ou simplesmente conversar sobre fotografia e natureza, sua mensagem será muito bem-vinda!
+        </p>
+        <div class="contatoIMG">
+        <img src="../images/contato.png" alt="Câmera em um tripé ao pôr do sol">
+    </div>
+        <p>
+          <span>Preencha o formulário abaixo </span>com seus dados e sua mensagem. <span>Leio cada contato com atenção e responderei o mais breve possível.</span>
+          Vamos conversar? Será um prazer te conhecer!
+        </p>
+        <p class="aviso">Formulário da prova. O envio está desativado nesta reprodução.</p>
+        <form method="dialog" autocomplete="off">
+        <div class="formulario">
+            <label for="nome">Nome:</label> <br>
+            <input id="nome" type="text" placeholder="insira seu nome"> <br>
+        </div>
+        <div class="formulario">
+            <label for="email">E-mail:</label><br>
+            <input type="email" id="email" placeholder="insira seu email"><br>
+        </div>
+        <div class="formularioTexto">
+            <label for="mensagem">Mensagem:</label><br>
+            <textarea rows="5" cols="145" id="mensagem" placeholder="insira uma mensagem"></textarea>
+        </div>
+        <div class="botao">
+            <input type="submit" id="enviar" disabled value="ENVIAR"><br>
+        </div>
+        </form>
+      </div>
+    </main>
+    <!-- Rodapé do site -->
+    <footer id="footer">
+      <p>&copy; 2025 Ana Silva Fotografia. Todos os direitos reservados.</p>
+    </footer>
+  </body>
+</html>
